@@ -20,6 +20,21 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
 
 ---
 
+## 2026-11-28 — 7 new events + posters (19 → 16)
+
+- **Added 7 new events** from Gohar's Nov 28 poster upload and calendar entries: ArevaHike
+  Friendsgiving (Nov 29, FREE), CSUN ASA Candlelight Vigil for Artsakh (Nov 29, FREE), Arvest × ACA
+  holiday card-making (Dec 3), AAMS Christmas Soirée (Dec 4), St. Leon Christmas Market (Dec 6,
+  FREE), Homenetmen Sipan Armenian dance classes (Wednesdays from Dec 9; one card), and AGBU
+  Pasadena-Glendale New Year's Eve (Dec 31).
+- **Removed 10 newly-past events** (Nov 17–26).
+- **Area filter:** added Sylmar, San Fernando, Mission Hills and Pacoima to San Fernando Valley.
+- The site now has **16 event cards**.
+- **Deploy:** preview saved to `/deploy-previews/2026-11-28/`. **Not deployed**; waiting for
+  Gohar's green light.
+
+---
+
 ## 2026-11-17 — 14 new events + posters (23 → 19)
 
 - **Kept Gohar's Nov 9 edit** on `main` (the schema.org Person search tag in the page head).
