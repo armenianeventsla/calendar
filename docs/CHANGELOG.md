@@ -30,8 +30,10 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
 - **Removed 10 newly-past events** (Nov 17–26).
 - **Area filter:** added Sylmar, San Fernando, Mission Hills and Pacoima to San Fernando Valley.
 - The site now has **16 event cards**.
-- **Deploy:** preview saved to `/deploy-previews/2026-11-28/`. **Not deployed**; waiting for
-  Gohar's green light.
+- **Deploy:** preview saved to `/deploy-previews/2026-11-28/`. **DEPLOYED to production on
+  2026-11-29** (Netlify deploy `6b0b76c6`) after Gohar's green light. The live index.html was
+  checked against the repo and matches it byte-for-byte. It shows 15 upcoming cards, because
+  Queernissage (Nov 28) now hides itself as past. `main` was fast-forwarded to match.
 
 ---
 

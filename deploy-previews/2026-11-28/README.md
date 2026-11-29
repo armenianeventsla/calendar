@@ -29,4 +29,5 @@ LuysHike #6, Sing Yerevan Sing, virtual speed dating, Zhengyalov Hats night, Tur
 
 ## Notes
 - Posters were resized to a maximum width of 1080 px for the site.
-- **Not deployed.** Production (`main` / Netlify) is unchanged and waiting for Gohar's green light.
+- **DEPLOYED to production on 2026-11-29** (Netlify deploy `6b0b76c6`) after Gohar's green
+  light. Checked live at armenianeventsla.com; `main` was updated to match.
