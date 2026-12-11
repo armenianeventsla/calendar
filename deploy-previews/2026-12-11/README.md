@@ -38,4 +38,5 @@ say the word to re-add it rolled forward).
 
 ## Notes
 - Total after this round: **13 events**.
-- No deploy performed. Awaiting green light before updating production / publishing to Netlify.
+- **DEPLOYED to production on 2026-12-11** (Netlify deploy `6b1c5a20`), verified live at
+  armenianeventsla.com.

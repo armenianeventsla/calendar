@@ -40,8 +40,9 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
 - **Removed 13 newly-past events** (Nov 28 – Dec 9), including the Burbank Sipan dance series
   (listed Dec 9; runs Wednesdays through Jan 13 — can be re-added rolled forward).
 - Total now **13 events**.
-- **Deploy:** preview saved to `/deploy-previews/2026-12-11/`. **Not deployed** — awaiting
-  Gohar's green light.
+- **Deploy:** preview saved to `/deploy-previews/2026-12-11/`. **DEPLOYED to production on
+  2026-12-11** (Netlify deploy `6b1c5a20`) after Gohar's green light — verified live at
+  armenianeventsla.com (13 events).
 
 ---
 
