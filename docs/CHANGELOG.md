@@ -20,6 +20,31 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
 
 ---
 
+## 2026-12-11 — 10 new events + posters (16 → 13)
+
+> Production had advanced to 16 events (deployed 2026-11-29 by another session). This branch
+> was restarted from the latest `main` and builds on that state.
+
+- **Added 10 new events** with Gohar's uploaded flyers (branch `claude/cowork-session-context-t7bjj1`):
+  - **Surj & Cookie Decorating Party** (NAMI Glendale) — Sat Dec 12, FREE (Community).
+  - **ArevaHike — Placerita Canyon & Waterfall** — Sun Dec 13, FREE (Community).
+  - **Christmas Cupcake Decorating Workshop** (Homenetmen Massis) — Sun Dec 13, $100 (Community).
+  - **Flavors of Armenia Cooking Class** (AYF Artsakh × Esso Bistro) — Sun Dec 13, $30 (Cultural).
+  - **Armenian Circle Dance Class** (St. Mary's Ladies Guild) — ongoing Sundays, FREE (Cultural).
+  - **Armenian Speed Dating — Christmas Edition** (Urartu Coffee) — Wed Dec 16, $35 (Social).
+  - **AESA Christmas Party** — Thu Dec 17, Burbank (Social).
+  - **"2026, You Hot Mess!" × Serov** — Sun Dec 20, El Portal Theatre, NoHo (Comedy).
+  - **Christmas at Cascad** (ugly sweater party) — Wed Dec 23, Glendale (Social).
+  - **Western Armenia: Our Roots. Our Return.** (String Harmonies) — Sat Feb 20, 2027, Santa Ana
+    (Music) — note: Orange County.
+- **Removed 13 newly-past events** (Nov 28 – Dec 9), including the Burbank Sipan dance series
+  (listed Dec 9; runs Wednesdays through Jan 13 — can be re-added rolled forward).
+- Total now **13 events**.
+- **Deploy:** preview saved to `/deploy-previews/2026-12-11/`. **Not deployed** — awaiting
+  Gohar's green light.
+
+---
+
 ## 2026-11-28 — 7 new events + posters (19 → 16)
 
 - **Added 7 new events** from Gohar's Nov 28 poster upload and calendar entries: ArevaHike
