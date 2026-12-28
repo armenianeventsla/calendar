@@ -84,7 +84,9 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
   Joseph Krikorian (cropped black bars), Jivalagian, St. Mary's 45th, Hamazkayin, Shirvanian/Nune,
   South Bay, Guram, Titiano. Mount Bible, Hrant Dink and ARS fill their frame (near-square/wide
   by design) with no margin to trim — candidates for a portrait re-upload if desired.
-- Refreshed the 2026-12-28 preview. **Pending redeploy.**
+- ✅ **Redeployed to production 2026-12-28** (Netlify deploy `6b32ed1e9039716361ba7f96`).
+  Verified live: trimmed/cropped posters serving (e.g. Joseph 444×600, Jivalagian 401×600,
+  Arbat 446×675), FAST on its gradient card. `main` fast-forwarded to match.
 
 ## 2026-12-11 — 10 new events + posters (16 → 13)
 
