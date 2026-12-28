@@ -79,7 +79,12 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
 - **FAST** — only art was a low-res wide text banner with no portrait content; dropped the poster
   and let the event use its themed gradient title-card instead (clean list row + gradient card).
 - Originals backed up; `index.html` event entries unchanged except removing FAST's `poster`.
-  Refreshed the 2026-12-28 preview. **Pending redeploy.**
+- **Second pass — trim blank margins.** Several supportarmenian.com share-cards had blank
+  padding around the flyer. Trimmed the dead space so they render as proper portraits:
+  Joseph Krikorian (cropped black bars), Jivalagian, St. Mary's 45th, Hamazkayin, Shirvanian/Nune,
+  South Bay, Guram, Titiano. Mount Bible, Hrant Dink and ARS fill their frame (near-square/wide
+  by design) with no margin to trim — candidates for a portrait re-upload if desired.
+- Refreshed the 2026-12-28 preview. **Pending redeploy.**
 
 ## 2026-12-11 — 10 new events + posters (16 → 13)
 
