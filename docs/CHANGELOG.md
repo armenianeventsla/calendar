@@ -20,6 +20,46 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
 
 ---
 
+## 2026-12-28 — 30 new events + posters (13 → 33)
+
+> Production was unchanged since the 2026-12-11 deploy (13 events); this branch built directly
+> on that state. Gohar uploaded a large batch of flyers to branch
+> `claude/cowork-session-context-t7bjj1`. All 30 were already on the Google Calendar (created
+> 2026-12-28), so no calendar changes were needed this round.
+
+- **Removed 10 past events** (all ended before Dec 28): Surj & Cookie, Armenian Frame Drum
+  Workshop, ArevaHike Placerita, Christmas Cupcake Workshop, Flavors of Armenia, Speed Dating
+  (Christmas), AESA Christmas Party, AGBU LA Choir, "2026 You Hot Mess" × Serov, Christmas at
+  Cascad. (Past events auto-hide; this is source cleanup.)
+- **Rolled forward** the recurring **St. Mary's Ladies Guild — Armenian Circle Dance Class**
+  to its next Sunday (Jan 3, 2027). Description is date-agnostic ("Every Sunday · 6:30 PM").
+- **Added 30 new events** with Gohar's uploaded flyers:
+  - **New Year's Eve (Dec 31):** Jivalagian Youth Center — Nidal Nasr (Gala); Happy New Year
+    2027 at Arbat — Martin Mkrtchyan & Hripsime Hakobyan (Gala); NYE 2027 with Kristine Pepelyan
+    & Gor Yepremyan (Gala); NYE Party — Holy Cross Cathedral (Gala); NYE with Joseph Krikorian
+    (Gala); New Year's Gala with Martik (Gala).
+  - **The Bear's New Year — Children's Christmas Show (Masha and the Bear)** — Dec 28–30 (Cultural).
+  - **Armenian Christmas:** Mount Bible Church service — Jan 3, FREE (Community); St. Leon
+    Christmas Eve Candlelight Liturgy — Jan 5, FREE (Community); St. Leon Christmas / Blessing
+    of Water — Jan 6, FREE (Community).
+  - **Concerts & shows:** Sibil — Acoustic Encore (OIA 50th) — Jan 3 (Music); St. Mary's 45th
+    Anniversary Christmas Concert — Jan 4, FREE (Music); Shirvanian 10th Anniv. — Nune Yesayan —
+    Jan 24 (Music); "Anoush" Opera — Sound of Children — Feb 7 (Music); Titiano Arson — Voice of
+    Aznavour — Apr 18 (Music); System of a Down — Rose Bowl — Jun 5 (Music).
+  - **Theater & comedy:** "Arizona" — Vahé Berberian — Jan 22–24 (Cultural); "The Passionate
+    Guest" — Feb 12 (Comedy); Kev Orkian — "No Sheet" — Feb 26 (Comedy); Guram Amaryan —
+    "New and Best" — Apr 10 (Comedy).
+  - **Galas:** Hamazkayin Shahan Shahnour 40th — Jan 16; Homenetmen Massis Chapter — Feb 20;
+    FAST 10th Anniversary — Mar 11; ARS Western USA (Save the Date) — Mar 14.
+  - **Community & culture:** Armenia Basketball Winter Camp — Jan 4–6 (Sports); Hye Notes in
+    NoHo karaoke — Jan 8, FREE (Social); Bronze Age Armenia lecture — Jan 21 (Cultural);
+    Homenetmen Shant New Year Breakfast — Jan 24 (Community); Hrant Dink's Legacies conference —
+    Jan 30, FREE (Cultural); South Bay Annual Dinner Dance — Feb 6 (Social).
+- All 30 uploaded flyers used as-is (all render full-frame; none were Reel screenshots). The AMAA
+  Child Care Luncheon (Apr 17) was on the calendar but had no uploaded poster, so it was skipped.
+- Net: 13 → **33 events**. Preview: `deploy-previews/2026-12-28/preview.html`. **Not yet deployed —
+  awaiting green light.**
+
 ## 2026-12-11 — 10 new events + posters (16 → 13)
 
 > Production had advanced to 16 events (deployed 2026-11-29 by another session). This branch
