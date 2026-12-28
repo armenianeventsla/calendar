@@ -60,8 +60,10 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
 - **Footer social links:** added **Facebook** (`facebook.com/ArmenianEventsLA`) and **X/Twitter**
   (`x.com/ArmenianEventLA`) icons to the footer row, alongside the existing Email · Instagram ·
   TikTok · YouTube icons (order: Email · Instagram · Facebook · X · TikTok · YouTube).
-- Net: 13 → **33 events**. Preview: `deploy-previews/2026-12-28/preview.html`. **Not yet deployed —
-  awaiting green light.**
+- Net: 13 → **33 events**. Preview: `deploy-previews/2026-12-28/preview.html`.
+- ✅ **Deployed to production 2026-12-28** (Netlify project `amazing-cranachan-4cc940`,
+  deploy `6b32d6e5affb021a9df068b6`). Verified live at https://armenianeventsla.com — 33 events,
+  new footer Facebook/X links serving. `main` fast-forwarded to match.
 
 ## 2026-12-11 — 10 new events + posters (16 → 13)
 
