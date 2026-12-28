@@ -65,18 +65,21 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
   deploy `6b32d6e5affb021a9df068b6`). Verified live at https://armenianeventsla.com — 33 events,
   new footer Facebook/X links serving. `main` fast-forwarded to match.
 
-## 2026-12-28b — Poster fix: normalize 6 wide promo cards
+## 2026-12-28b — Poster fix: crop wide promo cards to their content
 
 > Follow-up to the 2026-12-28 deploy. Six uploaded flyers were wide/landscape promo cards
 > (Arbat, Kristine & Gor, Martik, Anoush, Kev Orkian, FAST), so they rendered as short "tiny"
-> cards next to the tall portrait flyers. Normalized them to consistent portrait cards.
+> cards next to the tall portrait flyers. Per Gohar's direction, cropped each to its content
+> only (no blurred padding / fluff).
 
-- **Arbat** — cropped to its real centered portrait flyer (446×675).
-- **Kristine & Gor, Martik, Anoush, Kev Orkian, FAST** — composited onto a 4:5 portrait canvas
-  (1080×1350) with a blurred, darkened cover-fill of each image's own art behind the original,
-  so nothing is cropped and all cards share the same height.
-- Originals backed up; `index.html` event entries unchanged (same filenames). Refreshed the
-  2026-12-28 preview. **Pending redeploy.**
+- **Arbat, Kristine & Gor, Martik** — each had a real portrait flyer centered on a decorative
+  blurred background; cropped to the flyer (446–486 × 675).
+- **Kev Orkian, Anoush** — wide promo images with no inner flyer; cropped to the key subject
+  (Kev at the piano; the Anoush painting) → clean 504×630 portraits.
+- **FAST** — only art was a low-res wide text banner with no portrait content; dropped the poster
+  and let the event use its themed gradient title-card instead (clean list row + gradient card).
+- Originals backed up; `index.html` event entries unchanged except removing FAST's `poster`.
+  Refreshed the 2026-12-28 preview. **Pending redeploy.**
 
 ## 2026-12-11 — 10 new events + posters (16 → 13)
 
