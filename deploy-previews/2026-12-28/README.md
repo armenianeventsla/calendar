@@ -63,6 +63,11 @@ Flavors of Armenia · Speed Dating (Christmas) · AESA Christmas Party · AGBU L
 - Hrant Dink's Legacies — Conference (20th anniversary) — Jan 30, FREE (Cultural)
 - "The Time Has Come" — South Bay Annual Dinner Dance — Feb 6 (Social)
 
+## Footer social links
+Added **Facebook** (`facebook.com/ArmenianEventsLA`) and **X / Twitter** (`x.com/ArmenianEventLA`)
+icons to the footer social row, matching the existing style. Order is now:
+Email · Instagram · Facebook · X · TikTok · YouTube.
+
 ## Posters
 All 30 uploaded flyers were used **as-is** — none were Reel screenshots (no ▶ overlays), and the
 site renders each poster full-frame at its natural aspect ratio (no cropping). A few are wide

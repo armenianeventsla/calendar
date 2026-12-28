@@ -57,6 +57,9 @@ Newest entries first. Each dated entry corresponds to a snapshot saved in
     Jan 30, FREE (Cultural); South Bay Annual Dinner Dance — Feb 6 (Social).
 - All 30 uploaded flyers used as-is (all render full-frame; none were Reel screenshots). The AMAA
   Child Care Luncheon (Apr 17) was on the calendar but had no uploaded poster, so it was skipped.
+- **Footer social links:** added **Facebook** (`facebook.com/ArmenianEventsLA`) and **X/Twitter**
+  (`x.com/ArmenianEventLA`) icons to the footer row, alongside the existing Email · Instagram ·
+  TikTok · YouTube icons (order: Email · Instagram · Facebook · X · TikTok · YouTube).
 - Net: 13 → **33 events**. Preview: `deploy-previews/2026-12-28/preview.html`. **Not yet deployed —
   awaiting green light.**
 
